@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background :linear-gradient(150deg,rgb(241, 5, 190),rgb(245, 116, 116));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 350px;
+    background-color: rgba(255,255,255,0.2);
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+.input-box {
+    margin-bottom: 10px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 8px;
+    outline: none;
+}
+.input-box input:hover{
+    box-shadow: 0px 5px 20px rgba(220, 8, 195, 0.2);
+    
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 800;
+    font-family: sans-serif;
+    color: white;
+}
+
+#btn1,#btn2{
+    padding: 10px;
+    font-weight: 600;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    background:linear-gradient(to right,#c19ee2,#272135);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#btn1,#btn2:hover{
+   background-color:#664ba2;
+}
+.toggle{
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.toggle span{
+    color: #664ba2;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.SignIn{
+    display: none;
+}
+
+.messageBox{
+    background-color: #664ba2;
+    position: absolute;
+    padding: 30px;
+    font-weight: 800;
+    border-radius: 5px;
+    z-index: 999;
+    color: white;
+    animation: vishal 0.5s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    display: none;
+}
+#ShowLogin,#ShowSignUp:hover{
+text-decoration: underline;
+}
+
+@keyframes vishal {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
